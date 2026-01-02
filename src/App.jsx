@@ -1,0 +1,11 @@
+import EmployeeCard from "./components/EmployeeCard";
+import EmployeeList from "./components/EmployeeList";
+
+function App(){
+  return(
+    <div>
+      <EmployeeList/>
+    </div>
+  )
+}
+export default App;
